@@ -27,3 +27,17 @@ int main()
     printf("\nSecond largest number is %d",second);
     return 0;
 }
+/*Enter 10 elements:12
+34
+67
+56
+45
+34
+68
+26
+87
+90
+Largest number is 90
+Second largest number is 87*/
+
+
