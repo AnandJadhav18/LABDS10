@@ -47,4 +47,17 @@ int main()
 67
 48
 Enter value to be found: 48
-10 is the location of 48*/
+10 is the location of 48
+Enter the values in the array:
+12
+23
+34
+56
+78
+89
+90
+45
+23
+54
+Enter value to be found: 32
+Search is unsuccessful.*/
