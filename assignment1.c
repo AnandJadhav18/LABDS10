@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
     int data[11],i,large,second;
 
@@ -25,4 +25,5 @@ void main()
 
     printf("Largest number is %d",large);
     printf("\nSecond largest number is %d",second);
+    return 0;
 }
